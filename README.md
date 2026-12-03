@@ -35,7 +35,7 @@ A small inline script also handles the mobile menu toggle and a scroll-reveal an
 ## Project structure
 
 ```
-finlit-website/
+finlit-workshop-website/
 └── index.html   # The entire site: markup, styles, and scripts
 ```
 
@@ -44,8 +44,8 @@ finlit-website/
 Since this is a static single-file site with no dependencies, you can view it by simply opening the file in a browser:
 
 ```bash
-git clone https://github.com/nishi-kasat/finlit-website.git
-cd finlit-website
+git clone https://github.com/nishi-kasat/finlit-workshop-website.git
+cd finlit-workshop-website
 open index.html   # macOS; use `xdg-open` on Linux or just double-click on Windows
 ```
 
